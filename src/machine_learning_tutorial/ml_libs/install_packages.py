@@ -46,5 +46,5 @@ def install_packages(packages_to_install):
             install_package(package)
 
 
-packages = ["ipywidgets", "plotly", ("scikit-learn", "sklearn")]
+packages = ["ipywidgets", "plotly", "nbformat", ("scikit-learn", "sklearn")]
 install_packages(packages)
